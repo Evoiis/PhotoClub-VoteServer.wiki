@@ -12,8 +12,8 @@ The purpose of the project plan is:
 
 The project plan shall be approved by project team and primary stakeholders before its implementation.  Any further document changes  must be reviewed  and approved in the same manner:
 
-Version	Date created	Updated By	Date Baselined and Approved On	Approved By
-1.0.0	DDMMYYYY	 	DDMMYYYY	 
+| Version	| Date created	| Updated By	| Date Baselined and Approved On	| Approved By |
+| 1.0.0	| DDMMYYYY | 	 	| DDMMYYYY	| | |
 
 
 # 3. Project Description:
