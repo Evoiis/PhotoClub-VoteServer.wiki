@@ -21,4 +21,11 @@
 * user_id - unsigned int, NOT NULL, PRIMARY KEY, AUTOINCREMENT
 * user_name - string
 
+## Table: Results
+* photo_id
+* final_category1_score - unsigned float (out of 10)
+* final_category2_score - unsigned float (out of 10)
+* final_category3_score - unsigned float (out of 10)
+* final_cumulative_score - unsigned float (out of 30, sum of above cat1/2/3)
+
 
