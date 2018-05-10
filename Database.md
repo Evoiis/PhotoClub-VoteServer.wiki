@@ -20,6 +20,7 @@
 ## Table: Users
 * user_id - unsigned int, NOT NULL, PRIMARY KEY, AUTOINCREMENT
 * user_name - string
+* is_admin_user - boolean
 
 ## Table: Results
 * photo_id
