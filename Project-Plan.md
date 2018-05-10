@@ -18,14 +18,18 @@ The project plan shall be approved by project team and primary stakeholders befo
 
 # 3. Project Description:
 ## 3.1 Project Background
-(Describe the background and purpose of the project. Define the list of stakeholders (i.e. project sponsor or project team, collaborators/clients that will provide direction and authorization for the work) and their expected contributions. The introduction should enable anyone who is unfamiliar with the project to quickly understand why it has been undertaken.)
+_(Describe the background and purpose of the project. Define the list of stakeholders (i.e. project sponsor or project team, collaborators/clients that will provide direction and authorization for the work) and their expected contributions. The introduction should enable anyone who is unfamiliar with the project to quickly understand why it has been undertaken.)_
+
+Periodically, the Photo Club needs to select a number of images from a larger set of submissions from its members for external competitions.  In the past, this has been done via a scoring system made on paper while each image is projected for display.  However, tallying and calculating scores is labour-intensive and time-consuming.   More recently, the photo selection process has been taken offline and scoring is performed outside of club meetings be a selected judging panel.  This allows the club to spend its meeting time on other topics, but reduces the participation of its members in the photo selection process.
 
 ## 3.2 Objectives
-(Describe the objectives of the project, which are specifically related to what the project shall achieve. Objectives are measurable, such as a major deliverable to be produced (for instance the deliverable is documenting system architecture or a product to deliver or a package to install or a number of users to train, etc).
+_(Describe the objectives of the project, which are specifically related to what the project shall achieve. Objectives are measurable, such as a major deliverable to be produced (for instance the deliverable is documenting system architecture or a product to deliver or a package to install or a number of users to train, etc).
 
 This section briefly states the strategic level objectives of the project, focusing on how the project will achieve each objective by defining the specific requirements for each. The objectives should be SMART – Specific, Measurable, Attainable, Relevant and Time-bound. All stakeholders (project client, target users, steering committee, etc.) must be informed and agree on set-out objectives and requirements to fulfill.
 
- If the objectives were initially articulated in the Project Charter or SOW, at this stage, these should be further defined and detailed out with the key requirements).
+ If the objectives were initially articulated in the Project Charter or SOW, at this stage, these should be further defined and detailed out with the key requirements)._
+
+The objective of this project is to create a mobile site that members can use to vote on photos on their portable devices (phones, tablets).  Photos will still be projected onto the screen at the front of the meeting room as before, but instead of each member voting on a piece of paper, members will use their device to score each image.  Scores will be stored in a database and then the highest scoring image can be immediately calculated.
 
 Objectives	Summary                                                                                                                     	Key Requirements (requirements that need to be fulfilled in order to achieve objective)
 Objective 1	
